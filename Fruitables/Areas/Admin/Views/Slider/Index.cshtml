@@ -1,0 +1,41 @@
+﻿@model IEnumerable<Fruitables.Models.Slider>
+
+<div class="card">
+    <div class="card-body">
+        <h4 class="card-title">Sliders</h4>
+
+        <a class="btn btn-success mb-3" asp-area="Admin" asp-controller="Slider" asp-action="Create">Add Slider</a>
+
+        <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th>Title</th>
+                    <th>Description</th>
+                    <th>Image</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var slider in Model)
+                {
+                    <tr>
+                        <td>@slider.Title</td>
+                        <td>@slider.Description</td>
+                        <td>
+                            @if (!string.IsNullOrEmpty(slider.ImageUrl))
+                            {
+                                <img src="~/uploads/sliders/@slider.ImageUrl" width="100" />
+                            }
+                        </td>
+                        <td>
+                            <form asp-area="Admin" asp-controller="Slider" asp-action="Delete" asp-route-id="@slider.Id" method="post" class="d-inline">
+                                @Html.AntiForgeryToken()
+                                <button type="submit" class="btn btn-danger btn-sm">Delete</button>
+                            </form>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

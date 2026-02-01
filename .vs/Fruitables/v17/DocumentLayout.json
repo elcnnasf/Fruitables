@@ -1,0 +1,286 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\Desktop\\New folder\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E42AB8EA-48C1-4CE7-A5B5-D06972078ECA}|Fruitables\\Fruitables.csproj|c:\\users\\hp\\desktop\\new folder\\fruitables\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E42AB8EA-48C1-4CE7-A5B5-D06972078ECA}|Fruitables\\Fruitables.csproj|solutionrelative:fruitables\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E42AB8EA-48C1-4CE7-A5B5-D06972078ECA}|Fruitables\\Fruitables.csproj|c:\\users\\hp\\desktop\\new folder\\fruitables\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E42AB8EA-48C1-4CE7-A5B5-D06972078ECA}|Fruitables\\Fruitables.csproj|solutionrelative:fruitables\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E42AB8EA-48C1-4CE7-A5B5-D06972078ECA}|Fruitables\\Fruitables.csproj|c:\\users\\hp\\desktop\\new folder\\fruitables\\viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E42AB8EA-48C1-4CE7-A5B5-D06972078ECA}|Fruitables\\Fruitables.csproj|solutionrelative:fruitables\\viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E42AB8EA-48C1-4CE7-A5B5-D06972078ECA}|Fruitables\\Fruitables.csproj|c:\\users\\hp\\desktop\\new folder\\fruitables\\viewmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E42AB8EA-48C1-4CE7-A5B5-D06972078ECA}|Fruitables\\Fruitables.csproj|solutionrelative:fruitables\\viewmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E42AB8EA-48C1-4CE7-A5B5-D06972078ECA}|Fruitables\\Fruitables.csproj|c:\\users\\hp\\desktop\\new folder\\fruitables\\viewmodels\\basketvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E42AB8EA-48C1-4CE7-A5B5-D06972078ECA}|Fruitables\\Fruitables.csproj|solutionrelative:fruitables\\viewmodels\\basketvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E42AB8EA-48C1-4CE7-A5B5-D06972078ECA}|Fruitables\\Fruitables.csproj|c:\\users\\hp\\desktop\\new folder\\fruitables\\viewmodels\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E42AB8EA-48C1-4CE7-A5B5-D06972078ECA}|Fruitables\\Fruitables.csproj|solutionrelative:fruitables\\viewmodels\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E42AB8EA-48C1-4CE7-A5B5-D06972078ECA}|Fruitables\\Fruitables.csproj|c:\\users\\hp\\desktop\\new folder\\fruitables\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E42AB8EA-48C1-4CE7-A5B5-D06972078ECA}|Fruitables\\Fruitables.csproj|solutionrelative:fruitables\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E42AB8EA-48C1-4CE7-A5B5-D06972078ECA}|Fruitables\\Fruitables.csproj|c:\\users\\hp\\desktop\\new folder\\fruitables\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E42AB8EA-48C1-4CE7-A5B5-D06972078ECA}|Fruitables\\Fruitables.csproj|solutionrelative:fruitables\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E42AB8EA-48C1-4CE7-A5B5-D06972078ECA}|Fruitables\\Fruitables.csproj|c:\\users\\hp\\desktop\\new folder\\fruitables\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E42AB8EA-48C1-4CE7-A5B5-D06972078ECA}|Fruitables\\Fruitables.csproj|solutionrelative:fruitables\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E42AB8EA-48C1-4CE7-A5B5-D06972078ECA}|Fruitables\\Fruitables.csproj|c:\\users\\hp\\desktop\\new folder\\fruitables\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E42AB8EA-48C1-4CE7-A5B5-D06972078ECA}|Fruitables\\Fruitables.csproj|solutionrelative:fruitables\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E42AB8EA-48C1-4CE7-A5B5-D06972078ECA}|Fruitables\\Fruitables.csproj|c:\\users\\hp\\desktop\\new folder\\fruitables\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E42AB8EA-48C1-4CE7-A5B5-D06972078ECA}|Fruitables\\Fruitables.csproj|solutionrelative:fruitables\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E42AB8EA-48C1-4CE7-A5B5-D06972078ECA}|Fruitables\\Fruitables.csproj|c:\\users\\hp\\desktop\\new folder\\fruitables\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E42AB8EA-48C1-4CE7-A5B5-D06972078ECA}|Fruitables\\Fruitables.csproj|solutionrelative:fruitables\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E42AB8EA-48C1-4CE7-A5B5-D06972078ECA}|Fruitables\\Fruitables.csproj|c:\\users\\hp\\desktop\\new folder\\fruitables\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E42AB8EA-48C1-4CE7-A5B5-D06972078ECA}|Fruitables\\Fruitables.csproj|solutionrelative:fruitables\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E42AB8EA-48C1-4CE7-A5B5-D06972078ECA}|Fruitables\\Fruitables.csproj|c:\\users\\hp\\desktop\\new folder\\fruitables\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E42AB8EA-48C1-4CE7-A5B5-D06972078ECA}|Fruitables\\Fruitables.csproj|solutionrelative:fruitables\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E42AB8EA-48C1-4CE7-A5B5-D06972078ECA}|Fruitables\\Fruitables.csproj|c:\\users\\hp\\desktop\\new folder\\fruitables\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E42AB8EA-48C1-4CE7-A5B5-D06972078ECA}|Fruitables\\Fruitables.csproj|solutionrelative:fruitables\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\New folder\\Fruitables\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Fruitables\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\New folder\\Fruitables\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Fruitables\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T08:14:35.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\New folder\\Fruitables\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Fruitables\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\New folder\\Fruitables\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Fruitables\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAgwBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T08:07:59.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BasketVM.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\New folder\\Fruitables\\ViewModels\\BasketVM.cs",
+              "RelativeDocumentMoniker": "Fruitables\\ViewModels\\BasketVM.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\New folder\\Fruitables\\ViewModels\\BasketVM.cs",
+              "RelativeToolTip": "Fruitables\\ViewModels\\BasketVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T08:07:45.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginVM.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\New folder\\Fruitables\\ViewModels\\LoginVM.cs",
+              "RelativeDocumentMoniker": "Fruitables\\ViewModels\\LoginVM.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\New folder\\Fruitables\\ViewModels\\LoginVM.cs",
+              "RelativeToolTip": "Fruitables\\ViewModels\\LoginVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T08:06:49.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RegisterVM.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\New folder\\Fruitables\\ViewModels\\RegisterVM.cs",
+              "RelativeDocumentMoniker": "Fruitables\\ViewModels\\RegisterVM.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\New folder\\Fruitables\\ViewModels\\RegisterVM.cs",
+              "RelativeToolTip": "Fruitables\\ViewModels\\RegisterVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T08:06:46.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\New folder\\Fruitables\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "Fruitables\\Views\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\New folder\\Fruitables\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "Fruitables\\Views\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-22T08:04:47.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\New folder\\Fruitables\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Fruitables\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\New folder\\Fruitables\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Fruitables\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T21:01:09.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\New folder\\Fruitables\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Fruitables\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\New folder\\Fruitables\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Fruitables\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T21:01:05.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\New folder\\Fruitables\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Fruitables\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\New folder\\Fruitables\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Fruitables\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAIsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T20:57:24.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeVM.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\New folder\\Fruitables\\ViewModels\\HomeVM.cs",
+              "RelativeDocumentMoniker": "Fruitables\\ViewModels\\HomeVM.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\New folder\\Fruitables\\ViewModels\\HomeVM.cs",
+              "RelativeToolTip": "Fruitables\\ViewModels\\HomeVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T21:00:03.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\New folder\\Fruitables\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Fruitables\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\New folder\\Fruitables\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Fruitables\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T08:00:02.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\New folder\\Fruitables\\Program.cs",
+              "RelativeDocumentMoniker": "Fruitables\\Program.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\New folder\\Fruitables\\Program.cs",
+              "RelativeToolTip": "Fruitables\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T20:57:46.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\New folder\\Fruitables\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Fruitables\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\New folder\\Fruitables\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Fruitables\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T20:56:57.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\New folder\\Fruitables\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Fruitables\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\New folder\\Fruitables\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Fruitables\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T20:56:53.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\New folder\\Fruitables\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Fruitables\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\New folder\\Fruitables\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Fruitables\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T20:57:09.733Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
